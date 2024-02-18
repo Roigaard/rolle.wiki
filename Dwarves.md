@@ -1,5 +1,3 @@
-# Dwarves
-
 While known for their great subterranean nations, dwarves have long traded and traveled among the peoples of Krynn’s surface. The Cataclysm devastated
 many dwarven lands and destroyed some of their greatest underground kingdoms. Others, like the nation of Kayolin, were isolated from their allies as the New Sea flooded the land. And some, like the great dwarven realm of Thorbardin, turned inward and have yet to rejoin the world.
 
@@ -18,3 +16,9 @@ As a mountain dwarf, you might come from a dwarven nation like Kayolin or Thorba
 The dwarves barred from Thorbardin experienced the years following the Cataclysm on the surface. Nowknown as hill dwarves, they lived among the lands and peoples of the surface for centuries. Few still call themselves by their old name, the Neidar, preferring toforget their ties to their mountain dwarf cousins.
 
 Some hill dwarves live as traveling traders, while others make their homes among the communities of Ansalon’s other peoples. Still other groups eke out livesin ruins or harsh lands as reclusive survivalists. As a hill dwarf, you might come from lands near the great mountain dwarf nations or from a diverse town faraway. Or perhaps you come from everywhere, having been raised in a traveling
+
+## Heroic Ability
+
+> **Willpower Points: 3**<br>
+You can activate this ability when attacking someone who harmed you in the past (at least 1 point of damage) and get a boon to the roll. 
+It does not matter when the damage was inflicted. It may be wise to write down the names of everyone who harms you, so you do not forget them.
